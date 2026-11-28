@@ -1,0 +1,20 @@
+{
+  "store": "rimhauseu.myshopify.com",
+  "collection": {"id": "gid://shopify/Collection/716438864249", "handle": "daily-finds", "tag": "daily-finds"},
+  "metricool_blog_id": "8402535",
+  "products": [
+    {
+      "title": "Wheel Rim Rug – Round Car Wheel Floor Mat",
+      "shopify_id": "gid://shopify/Product/15986707661177",
+      "handle": "wheel-rim-rug-round-car-wheel-floor-mat",
+      "aliexpress_url": "https://www.aliexpress.com/item/1005010249997764.html",
+      "role": "evergreen",
+      "status": "active",
+      "created": "2026-11-27",
+      "activated": "2026-11-27",
+      "videos": [],
+      "notes": "Store's first product. Never archive automatically. Some designs show wheel brand logos (BBS, Nismo) – never show or mention those brand names in videos/captions; pick images/crops without readable logos."
+    }
+  ],
+  "runs": []
+}
